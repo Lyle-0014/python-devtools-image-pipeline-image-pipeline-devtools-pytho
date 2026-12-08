@@ -1,0 +1,19 @@
+# python-devtools-image-pipeline-image-pipeline-devtools-pytho
+
+> Python service that resizes developer-tool images and stores thumbnails on upload.
+
+## What this repository proves
+
+User outcome: A runnable upload boundary that makes deterministic thumbnails and records release diagnostics.
+Use case: devtools-image-upload
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.put_object`
+
+Infrai capabilities used: storage.bucket.create, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `tests/test_image_upload.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
